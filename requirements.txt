@@ -1,0 +1,9 @@
+streamlit>=1.50
+pandas
+numpy
+Pillow
+pymupdf
+deep-translator
+pyotp
+qrcode[pil]
+Authlib>=1.3.2
