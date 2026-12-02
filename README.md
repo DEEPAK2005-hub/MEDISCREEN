@@ -1,3 +1,4 @@
+
 # MediScreen: patient health companion
 A platform where patients check and understand their health. It explains, it does not diagnose, and it never replaces a doctor.
 Ask any health question | understand ANY medical report (lab, scan, discharge summary, photo) | read handwritten prescriptions and explain each medicine | 20 languages | health log | private accounts with two-step verification and Google sign-in.
@@ -14,3 +15,7 @@ Keep data/ and .streamlit/secrets.toml private.
 
 ## Demo without surprises
 See DEMO_GUIDE.md.
+
+# MEDISCREEN
+AN INTELLIGENT MEDICAL ASSISTENCE PLATFORM
+
